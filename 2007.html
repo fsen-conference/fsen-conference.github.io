@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head><script nonce="75C6D758DAC">var zphInj="eyJkc3RfaXAiOiI5NC4xODQuMjEwLjIiLCJkc3RfcG9ydCI6IjgwIiwiZW5jb2RlZF9odHRwX2hvc3QiOiJabk5sYmk1cGNnPT0iLCJlbmNvZGVkX3ZpYSI6IiIsImh0dHBfc3RhdHVzIjoiMjAwIiwiZW5jb2RlZF9odHRwX3NlcnZlciI6IlRXbGpjbTl6YjJaMExVbEpVdz09IiwibWV0aG9kIjoiR0VUIiwiY29udGVudF9sZW5ndGgiOiIxODU0OCIsImVuY29kZWRfY29udGVudF90eXBlIjoiZEdWNGRDOW9kRzFzIiwiaW50ZXJmYWNlIjoiZXRoMS0wMS4zMTIiLCJydWxlX2lkIjoiezAwMDAwMDkzLTAwMkItMDA0RS04RDUyLUQwRDZGNUQ5NTlERH0iLCJpc19leGNlcHRpb24iOiIwIiwiYWN0aW9uX2J5X2V4Y2VwdGlvbiI6IlBSRVZFTlQiLCJ0cmFjayI6ImxvZyIsImluY2lkZW50X2lkIjoiezc1QzZENzU4LURBQzMtOEFGMy01QjNDLTlFQTQyQzZDRjhENH0ifQ=="</script><script nonce="75C6D758DAC" src='https://gw-fcup.fc.up.pt/zph/token_generator.php?api_key={1CAB8709-6BDB-6143-B366-ADCA76476EC9}' crossorigin></script><script nonce="75C6D758DAC" src='https://gw-fcup.fc.up.pt/zph/js/sm.js?api_key={1CAB8709-6BDB-6143-B366-ADCA76476EC9}' crossorigin></script><script nonce="75C6D758DAC" src='https://zerophishing.iaas.checkpoint.com/1/zp.js?api_key={1CAB8709-6BDB-6143-B366-ADCA76476EC9}' defer crossorigin></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FSEN07</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background: #FFFFFF;
+            min-width: 1024px;
+        }
+
+        /* Banner Styles */
+        .site-banner {
+            background: linear-gradient(180deg, #8090b0 0%, #6080a0 100%);
+            padding: 10px 0;
+            position: relative;
+            overflow: hidden;
+            border-bottom: 1px solid #4060a0;
+        }
+
+        .banner-content {
+            position: relative;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 10px 20px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .banner-title {
+            text-align: center;
+            flex-grow: 1;
+            color: #FFD700;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        .banner-title h1 {
+            font-size: 24px;
+            margin: 0;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        /* Logo Bar */
+        .logo-bar {
+            background: linear-gradient(180deg, #7090c8 0%, #4070b8 100%);
+            padding: 15px 0;
+            border-bottom: 1px solid #666;
+        }
+
+        .logo-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+            gap: 16px;
+        }
+
+        .logo-img {
+            height: 60px;
+            object-fit: contain;
+        }
+
+
+        /* Navigation Strip */
+        .nav-strip {
+            background: linear-gradient(180deg, #ffd700 0%, #ffb700 100%);
+            padding: 5px 20px;
+            text-align: right;
+            border-bottom: 1px solid #cc9900;
+        }
+
+        /* Main Content Layout */
+        .main-container {
+            display: flex;
+            max-width: 1000px;
+            margin: 20px auto;
+            gap: 20px;
+        }
+
+        /* child Content Layout */
+        .child-container {
+            flex-direction: column;
+            display: flex;
+            max-width: 1000px;
+            /*margin: 20px auto;*/
+            gap: 20px;
+
+            flex: 1;
+
+        }
+
+        /* Sticky Sidebar */
+        .sidebar {
+            width: 200px;
+            position: sticky;
+            top: 20px;
+            height: fit-content;
+        }
+
+        .menu-header {
+            background: linear-gradient(180deg, #7090c8 0%, #4070b8 100%);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 8px 8px 0 0;
+            font-weight: bold;
+        }
+
+        .menu-content {
+            background: linear-gradient(90deg, #e0e0e0 0%, #f0f0f0 100%);
+            border: 1px solid #ccc;
+            border-top: none;
+            border-radius: 0 0 8px 8px;
+            padding: 10px 0;
+        }
+
+        .menu-content a {
+            display: block;
+            padding: 5px 15px;
+            color: #00008B;
+            text-decoration: none;
+            font-size: 12px;
+        }
+
+        .menu-content a:hover {
+            background: #d0d0d0;
+        }
+
+        /* Main Content Area */
+        .content {
+            flex: 1;
+            background: white;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            padding: 20px;
+        }
+
+        .welcome-header {
+            background: linear-gradient(180deg, #7090c8 0%, #4070b8 100%);
+            color: white;
+            padding: 8px 15px;
+            border-radius: 8px 8px 0 0;
+            margin: -20px -20px 20px -20px;
+        }
+
+        .conference-title {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .conference-title h2 {
+            font-size: 16px;
+            margin: 0;
+            color: #000;
+        }
+
+        .conference-image {
+            text-align: center;
+            margin: 20px 0;
+        }
+
+        .conference-image img {
+            max-width: 400px;
+            border: 1px solid #ccc;
+        }
+
+        .image-caption {
+            text-align: center;
+            font-size: 12px;
+            color: #666;
+            margin-top: 5px;
+        }
+
+        .about-section {
+            font-size: 12px;
+            line-height: 1.5;
+            margin: 20px 0;
+        }
+
+
+        h1,
+        h2,
+        h3 {
+            color: #003399;
+        }
+
+        a {
+            color: #364D67;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        .status {
+            font-weight: bold;
+        }
+
+        .closed {
+            color: red;
+        }
+
+        .announced {
+            color: red;
+        }
+
+        ul {
+            margin-left: 20px;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Site Banner -->
+    <div class="site-banner">
+        <div class="banner-content">
+            <div class="banner-title">
+                <h1 style="color: #FFD700;">IPM International Symposium on <br> FUNDAMENTALS OF SOFTWARE ENGINEERING
+                </h1>
+                <p>(FSEN07)</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logo Bar -->
+    <div class="logo-bar">
+        <div class="logo-container" style="display: flex; justify-content: center; gap: 20px;">
+            <img src="2007/IPM.gif" alt="IPM Logo" class="logo-img">
+            <img src="2007/acmsig.gif" alt="acmsig Logo" class="logo-img">
+            <img src="2007/ifip.gif" alt="ifip Logo" class="logo-img">
+            <img src="2007/springer.gif" alt="springer Logo" class="logo-img">
+            <img src="2007/ismo.gif" alt="ismo Logo" class="logo-img">
+            <img src="2007/tehran.gif" alt="Tehran University Logo" class="logo-img">
+            <img src="2007/sharif.gif" alt="Sharif University Logo" class="logo-img">
+        </div>
+    </div>
+
+
+    <!-- Navigation Strip -->
+    <div class="nav-strip">
+
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Sticky Sidebar -->
+        <div class="sidebar">
+            <div class="menu-header">Main Menu</div>
+            <div class="menu-content">
+                <a href="2007.html#">Home</a>
+                <a href="2007.html#Topics">Topics of Interest</a>
+                <a href="2007.html#Call for Papers">Call for Papers</a>
+                <a href="2007.html#Proceedings">Proceedings</a>
+                <a href="2007.html#Dates">Important Dates</a>
+                <a href="2007.html#Speakers">Keynote Speakers</a>
+                <a href="2007.html#Tutorials">Tutorials</a>
+                <a href="2007.html#Committees">Committees</a>
+                <a href="2005.html">Previous Event</a>
+                <a href="2007.html#Programme">Programme</a>
+                <a href="http://fsen.ir/2007/modulesda50.html?name=Content&pa=showpage&pid=1" target="_blank">Travel
+                    Info</a>
+                <a href="http://fsen.ir/2007/modulesa84b.html?name=Content&pa=showpage&pid=8" target="_blank">Image
+                    Gallery</a>
+            </div>
+        </div>
+
+        <!-- Main Content Area -->
+        <div class="child-container">
+            <div class="content">
+
+                <div class="welcome-header">
+                    Welcome to FSEN07!
+                </div>
+
+                <div class="conference-title">
+                    <h2>IPM International Symposium on Fundamentals of Software Engineering</h2>
+                    <p>(FSEN07)</p>
+                    <p>April 17-19 2007, Tehran, Iran</p>
+                    <p><a href="http://fsen.ir/2007/SymposiumProgram/FSEN07_CFP.pdf" target="_blank"
+                            style="font-size: 12px;">Call For
+                            Papers</a></p>
+                </div>
+
+                <div class="conference-image">
+                    <img src="2007/bagh_melli.jpg" alt="Baghe Melli Gate, Tehran">
+                    <div class="image-caption">
+                        Baghe Melli Gate, Tehran<br>
+                        Image Source: Tehran Galandari
+                    </div>
+
+                </div>
+                <div class="about-section">
+                    <h3 style="color: #00008B;">About FSEN</h3>
+                    <p>
+                        FSEN is an international symposium aiming to bring together researchers, engineers,
+                        developers
+                        and practitioners from universities and industry working in every area of formal methods.
+                        This
+                        symposium seeks to facilitate the transfer of experience, adaptation of methods, and where
+                        possible, collaboration between different groups. The topics may cover any aspect in formal
+                        methods, especially those related to advancing the application of formal methods in software
+                        industry and promoting their integration with practical engineering techniques. Following
+                        the
+                        success of the previous FSEN in 2005 a next symposium will be held in April 2007.
+                    </p>
+                    <div class="conference-title">
+                        <a href="http://cs.ipm.ac.ir/FSEN05/page/Pictures.html" target="_blank"
+                            style="font-size: 12px;"> FSEN05
+                            Photos</a> <br>
+                        <a href="http://fsen.ir/2007/SymposiumProgram/FSENPersianReport.pdf" style="font-size: 12px;"
+                            target="_blank">FSEN Report in Persian</a><br>
+
+                    </div>
+
+
+                </div>
+
+            </div>
+            <div class="content">
+                <div class="welcome-header">
+                    Symposium Information
+
+                </div>
+
+
+                <div class="about-section">
+                    <h3 style="color: #00008B;" id="Topics">Topics of Interest</h3>
+                    <p>
+                        The topics of this symposium include, but are not restricted to, the
+                        following:
+                    </p>
+                    <ul>
+                        <li>Models of programs and systems</li>
+                        <li>Software specification, validation and verification</li>
+                        <li>Software architectures and their description languages</li>
+                        <li>Object and multi-agent systems</li>
+                        <li>Coordination and feature interaction</li>
+                        <li>Integration of formal and informal methods</li>
+                        <li>Integration of different formal methods</li>
+                        <li>Component-based development</li>
+                        <li>Service-oriented development</li>
+                        <li>Model checking and theorem proving</li>
+                        <li>Software and hardware verification</li>
+                        <li>CASE tools and tool integration</li>
+                        <li>Application to industrial cases</li>
+                    </ul>
+                    <h2 id="Call for Papers">Call for Papers</h2>
+                    <p>The length of each paper including figures and references must not exceed 15 pages and should
+                        conform to Springer LNCS style. All papers must be submitted in PDF or postscript format.
+                        Submissions should explicitly state their contribution and their relevance to the theme of
+                        the
+                        symposium. Other criteria for selection will be originality, significance, correctness, and
+                        clarity. Simultaneous or similar submissions to other conferences or journals are not
+                        allowed.
+                    </p>
+                    <p>You can submit your papers/abstracts via the following link:
+                        <a href="http://www.easychair.org/FSEN07/" target="_blank">http://www.easychair.org/FSEN07/</a>
+                    </p>
+
+                    <h2 id="Proceedings">Proceedings</h2>
+                    <p>The post-proceedings of FSEN07 will be published by Springer Verlag inthe LNCS series. There
+                        will
+                        also be a pre-proceeding for the acceptedpapers, which is printed locally at IPM. This
+                        pre-proceeding will be made available at the conference.
+                        A special issue of Fundamenta Informaticae will be published from the invited papers of FSEN
+                        '05. Selected papers of FSEN '07 will also be published in a special issue of Fundamenta
+                        Informaticae (to be confirmed).</p>
+
+                    <h2 id="Dates">Important Dates</h2>
+                    <ul>
+                        <li>Abstract Submission: October 20, 2006 <span class="status closed">(closed)</span></li>
+                        <li>Paper Submission: October 27, 2006 <span class="status closed">(closed)</span></li>
+                        <li>Notification: December 15, 2006 <span class="status announced">(announced)</span></li>
+                        <li>Camera Ready: January 12, 2007</li>
+                        <li>Symposium: April 17-19, 2007</li>
+                    </ul>
+
+                    <h2 id="Speakers">Keynote Speakers</h2>
+                    <ul>
+                        <li>James C. Browne - University of Texas at Austin, USA</li>
+                        <li>Masahiro Fujita - University of Tokyo, Japan</li>
+                        <li>Davide Sangiorgi - University of Bologna, Italy</li>
+                        <li>Peter D. Mosses - Swansea University, UK</li>
+                    </ul>
+                    <p><a href="2007.html#">Click for details</a></p>
+
+                    <h2 id="Tutorials">IFIP WG 2.2 Tutorials</h2>
+                    <ul>
+                        <li>Davide Sangiorgi - University of Bologna, Italy</li>
+                        <li>Peter D. Mosses - Swansea University, UK</li>
+                    </ul>
+                    <p><a href="2007.html#">Click for details</a></p>
+
+                    <h2 id="Committees">Committees</h2>
+                    <h3 style="color: #000;">General Chairs:</h3>
+                    <ul>
+                        <li>Ali Movaghar - Sharif University of Technology, Iran; IPM, Iran</li>
+                        <li>Jan Rutten - CWI, Netherlands; Vrije Universiteit, The Netherlands</li>
+                    </ul>
+
+                    <h3 style="color: #000;">PC Chairs:</h3>
+                    <ul>
+                        <li>Farhad Arbab - CWI, Netherlands; Leiden University, Netherlands</li>
+                        <li>Marjan Sirjani - Tehran University, Iran; IPM, Iran</li>
+                    </ul>
+
+                    <h3 style="color: #000;">Local Arrangement Chair:</h3>
+                    <ul>
+                        <li>Hamidreza Shahriari - IPM, Iran</li>
+                    </ul>
+
+                    <h2 id="Programme">Program Committee</h2>
+                    <ul>
+                        <li>Gul Agha - University of Illinois at Urbana - Champaign, USA</li>
+                        <li>Farhad Arbab - CWI, Netherlands; Leiden University, Netherlands; University of Waterloo,
+                            Canada</li>
+                        <li>Mohammad Ardeshir - Sharif University of Technology, Iran</li>
+                        <li>Christel Baier - University of Bonn, Germany</li>
+                        <li>Frank de Boer - CWI, Netherlands; Leiden University, Netherlands</li>
+                        <li>Marcello Bonsangue - Leiden University, Netherlands</li>
+                        <li>Mario Bravetti - University of Bologna</li>
+                        <li>James C. Browne - University of Texas at Austin, USA</li>
+                        <li>Michael Butler - University of Southampton, UK</li>
+                        <li>Nancy Day - University of Waterloo, Canada</li>
+                        <li>Masahiro Fujita - University of Tokyo, Japan</li>
+                        <li>Maurizio Gabbrielli - University of Bologna, Italy</li>
+                        <li>Radu Grosu - State University of New York at Stony Brook, USA</li>
+                        <li>Jan Friso Groote - Technical University of Eindhoven, Netherlands</li>
+                        <li>Michael Huth - Imperial College of London, UK</li>
+                        <li>Joost Kok - Leiden University, Netherlands</li>
+                        <li>Mohammad Reza Meybodi - AmirKabir University of Technology, Iran</li>
+                        <li>Seyyed Hassan Mirian - Sharif University of Technology, Iran</li>
+                        <li>Marta Kwiatkowska - University of Birmingham, UK</li>
+                        <li>Ugo Montanari - University of Pisa, Italy</li>
+                        <li>Mohammad Reza Mousavi - Technical University of Eindhoven, Netherlands</li>
+                        <li>Ali Movaghar - IPM, Iran; Sharif University of Technology, Iran</li>
+                        <li>Andrea Omicini - University of Bologna, Italy</li>
+                        <li>George Papadopoulos - University of Cyprus, Cyprus</li>
+                        <li>Jan Rutten - CWI, Netherlands; Vrije University Amsterdam, Netherlands</li>
+                        <li>Sandeep Shukla - Virginia Tech, USA</li>
+                        <li>Marjan Sirjani - IPM, Iran; Tehran University, Iran</li>
+                        <li>Carolyn Talcott - SRI International, USA</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="conference-title">Copyright © 2006 by <a rel="nofollow" href="https://web.archive.org/web/20200304072527/http://ipm.ac.ir/">IPM</a><br>
+                Web site engine code is copyright ©2005 by <a href="https://web.archive.org/web/20200304072527/http://phpnuke.org/">php nuke</a>
+            </p>
+        </div>
+        
+    </div>
+
+</body>
+
+</html>
